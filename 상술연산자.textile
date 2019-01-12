@@ -1,14 +1,13 @@
-package lecture20190105;
 
-public class Lecture04 {
 
-//상술연산자
-
- public static void main(String[] args) {
-
-  // TODO Auto-generated method stub
+  
+~~~
         int num1 = 10;
+
         int num2 = 14;
+
+  
+
         //연상결과를 담기위한 변수선언 
 
         int sum = num1 + num2;
@@ -28,9 +27,11 @@ public class Lecture04 {
   System.out.println("num1 num2을 나눈것은  : "+div);
 
   System.out.println("num1 num2의 차는 : "+minus);
- }
 
-}
+  ~~~
+
+ 
+
 
 
 
